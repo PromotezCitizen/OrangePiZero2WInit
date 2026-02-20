@@ -7,7 +7,7 @@ HOME_DIR=$(getent passwd "$REAL_USER" | cut -d: -f6)
 
 SCRIPT_DIR="$HOME_DIR/init-script"
 
-git clone --depth 1 [URL] "$SCRIPT_DIR"
+git clone --depth 1 https://github.com/PromotezCitizen/OrangePiZero2WInit.git "$SCRIPT_DIR"
 
 find "$SCRIPT_DIR" -type f -name "*.sh" \
   -exec dos2unix {} + \
