@@ -2,6 +2,7 @@
 set -e
 
 if command -v caddy >/dev/null 2>&1; then
+  echo "Caddy is already installed.."
   sudo systemctl enable --now caddy
   exit 0
 fi
